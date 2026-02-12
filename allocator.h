@@ -15,7 +15,7 @@ extern header_t *head;
 extern header_t *tail;
 
 // Function prototypes
-void *extend(size_t size);  // Extends the heap
+header_t *extend(size_t size);  // Extends the heap
 
 void *allocate(size_t size);  // Allocates 'size' bytes
 
